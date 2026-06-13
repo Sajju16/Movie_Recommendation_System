@@ -1,0 +1,4 @@
+[console_scripts]
+movie-recom-evaluate = movie_recom.evaluate:evaluate
+movie-recom-make-user-item = movie_recom.create_user_item:main
+movie-recom-server = movie_recom.server:main
